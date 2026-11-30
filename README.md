@@ -76,6 +76,8 @@ En el desplegable de funciones elige `pruebaLogin` y pulsa **Ejecutar**. Acepta 
 3. Copia la URL que termina en `/exec`.
 4. Comprueba que está protegida: abre `…/exec?accion=planta1&token=mal` en el navegador. Debe responder **No autorizado** y el robot no se mueve.
 
+**Siguiente paso:** crea el botón en tu móvil con la [guía de atajos](ATAJOS.md).
+
 Si cambias el código más adelante, vuelve a **Implementar → Gestionar implementaciones →** lápiz **→ Nueva versión**. La URL no cambia.
 
 ## Órdenes disponibles
@@ -94,19 +96,14 @@ No uses `planta1` o `planta2` para retomar una limpieza pausada: cambian de mapa
 
 ## Atajos del móvil
 
-### iPhone (Atajos)
+Con el script publicado, falta el botón en tu móvil: un único icono con un menú (*Planta 1, Planta 2, Pausar, Seguir, Base*).
 
-Un único atajo con menú:
+**Guía paso a paso: [ATAJOS.md](ATAJOS.md)**. Incluye:
 
-1. **Elegir del menú** con las opciones *Planta 1, Planta 2, Pausar, Seguir, Base* (y *Localizar* si quieres).
-2. Dentro de cada opción: **Obtener contenido de URL** con su dirección (`…/exec?accion=planta1&token=TU_CLAVE`, etc.) y debajo **Mostrar contenido**, para ver la respuesta.
-3. Añádelo a la pantalla de inicio desde el botón de compartir.
-
-### Android (HTTP Shortcuts)
-
-1. Instala **HTTP Shortcuts**.
-2. Crea una variable de tipo **Select** con las mismas opciones (valores `planta1`, `planta2`, `pausar`, `seguir`, `base`).
-3. Crea un atajo con la URL `…/exec?accion={variable}&token=TU_CLAVE` y ponlo en la pantalla de inicio.
+- las direcciones exactas de cada orden y una prueba segura,
+- **iPhone**: cómo crear el atajo con la app Atajos y ponerlo en la pantalla de inicio,
+- **Android**: cómo hacerlo con la app HTTP Shortcuts,
+- una tabla de errores frecuentes y qué significan.
 
 ## Seguridad y privacidad
 

@@ -76,6 +76,8 @@ In the function dropdown pick `pruebaLogin` and click **Run**. Accept the permis
 3. Copy the URL ending in `/exec`.
 4. Check it is protected: open `…/exec?accion=planta1&token=wrong` in a browser. It must answer **No autorizado** and the robot must not move.
 
+**Next step:** build the button on your phone with the [shortcuts guide](SHORTCUTS.en.md).
+
 If you change the code later, go to **Deploy → Manage deployments →** pencil **→ New version**. The URL stays the same.
 
 ## Available commands
@@ -94,19 +96,14 @@ Don't use `planta1` or `planta2` to resume a paused cleaning: they switch maps a
 
 ## Phone shortcuts
 
-### iPhone (Shortcuts)
+With the script published, you still need the button on your phone: a single icon with a menu (*Planta 1, Planta 2, Pausar, Seguir, Base*).
 
-A single shortcut with a menu:
+**Step-by-step guide: [SHORTCUTS.en.md](SHORTCUTS.en.md)**. It includes:
 
-1. **Choose from Menu** with the options *Planta 1, Planta 2, Pausar, Seguir, Base* (and *Localizar* if you like).
-2. Inside each option: **Get Contents of URL** with its address (`…/exec?accion=planta1&token=YOUR_KEY`, etc.) and **Show Result** below it, so you can see the response.
-3. Add it to your home screen from the share button.
-
-### Android (HTTP Shortcuts)
-
-1. Install **HTTP Shortcuts**.
-2. Create a **Select** variable with the same options (values `planta1`, `planta2`, `pausar`, `seguir`, `base`).
-3. Create a shortcut with the URL `…/exec?accion={variable}&token=YOUR_KEY` and put it on your home screen.
+- the exact addresses for each command and a safe test,
+- **iPhone**: how to build the shortcut with the Shortcuts app and put it on your home screen,
+- **Android**: how to do it with the HTTP Shortcuts app,
+- a table of common errors and what they mean.
 
 ## Security and privacy
 
